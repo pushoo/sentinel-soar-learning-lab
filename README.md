@@ -117,9 +117,9 @@ Full shot lists: [docs/video-series.md](docs/video-series.md)
 
 After Sentinel 101, three short beginner series go deeper into each tool in this lab. Every episode is about 1 to 1.5 minutes, uses one everyday analogy, then shows the real thing in this lab with synthetic data. Watch them in order.
 
-- ⚙️ **Logic Apps 101** (9 episodes): [playlist](https://www.youtube.com/playlist?list=PLVvlY_JdOdjo). Triggers, actions, expressions, managed identity, run history and Logic Apps as Sentinel playbooks. Lab files: [`logic-apps/`](logic-apps/), [`playbooks/`](playbooks/), guides [02](docs/02-ingest-logic-app.md) and [04](docs/04-playbooks.md)
-- 🔀 **Shuffle 101** (9 episodes): [playlist](https://www.youtube.com/playlist?list=PLDadymNcqIQw). What SOAR is, locking Shuffle down, apps and secrets, and the two workflows: Sentinel to TheHive, and closing the loop. Lab files: [`soar/shuffle/`](soar/shuffle/), guide [05](docs/05-shuffle-thehive.md)
-- 🐝 **TheHive 101** (8 episodes): [playlist](https://www.youtube.com/playlist?list=PLKYCG1hT414s). Organisations and roles, alerts vs cases, working and closing a case, dashboards, and TheHive vs the XSOAR War Room. Lab files: [`soar/thehive/`](soar/thehive/), guide [05](docs/05-shuffle-thehive.md)
+- ⚙️ **Logic Apps 101** (9 episodes): [playlist](https://www.youtube.com/playlist?list=PLVvlY_JdOdjo). Triggers, actions, expressions, managed identity, run history and Logic Apps as Sentinel playbooks. Lab files: [`logic-apps/`](logic-apps/), [`playbooks/`](playbooks/), guides [02](docs/02-ingest-logic-app.md) and [04](docs/04-playbooks.md) · Written guides: [`docs/logic-apps-101/`](docs/logic-apps-101/README.md)
+- 🔀 **Shuffle 101** (9 episodes): [playlist](https://www.youtube.com/playlist?list=PLDadymNcqIQw). What SOAR is, locking Shuffle down, apps and secrets, and the two workflows: Sentinel to TheHive, and closing the loop. Lab files: [`soar/shuffle/`](soar/shuffle/), guide [05](docs/05-shuffle-thehive.md) · Written guides: [`docs/shuffle-101/`](docs/shuffle-101/README.md)
+- 🐝 **TheHive 101** (8 episodes): [playlist](https://www.youtube.com/playlist?list=PLKYCG1hT414s). Organisations and roles, alerts vs cases, working and closing a case, dashboards, and TheHive vs the XSOAR War Room. Lab files: [`soar/thehive/`](soar/thehive/), guide [05](docs/05-shuffle-thehive.md) · Written guides: [`docs/thehive-101/`](docs/thehive-101/README.md)
 
 <details>
 <summary><b>Logic Apps 101: all episodes</b></summary>
