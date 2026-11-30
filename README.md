@@ -92,7 +92,7 @@ doesn't show up you know which hop broke.
 [![Watch the full course on YouTube](https://img.youtube.com/vi/JT4phZDic5Q/hqdefault.jpg)](https://youtu.be/JT4phZDic5Q)
 
 - ▶ **Full course, all parts in one video (32 min):** [https://youtu.be/JT4phZDic5Q](https://youtu.be/JT4phZDic5Q). Chapters and scripts: [docs/videos/full-course.md](docs/videos/full-course.md)
-- 📺 **Playlist, Microsoft Sentinel for Beginners (Sentinel 101):** [https://www.youtube.com/playlist?list=PLYyAEoIo5XUE](https://www.youtube.com/playlist?list=PLYyAEoIo5XUE). Ten short episodes plus the full course
+- 📺 **Playlist, Microsoft Sentinel for Beginners (Sentinel 101):** [https://www.youtube.com/playlist?list=PLYyAEoIo5XUE](https://www.youtube.com/playlist?list=PLYyAEoIo5XUE). Ten short episodes plus the full course Written guides: [`docs/sentinel-101/`](docs/sentinel-101/README.md)
 - ⚙️ **Then go deeper:** [Logic Apps 101](https://www.youtube.com/playlist?list=PLVvlY_JdOdjo) → [Shuffle 101](https://www.youtube.com/playlist?list=PLDadymNcqIQw) → [TheHive 101](https://www.youtube.com/playlist?list=PLKYCG1hT414s), 26 short episodes ([all links below](#part-2-soar-deep-dives-logic-apps-101--shuffle-101--thehive-101))
 - 🔔 **Channel:** [CISSP Coffee Shot](https://www.youtube.com/@CISSP-COFFEE-SHOT)
 
@@ -104,7 +104,7 @@ doesn't show up you know which hop broke.
 | 3 | The custom table and its transform | [script](docs/videos/ep03-custom-table-script.md) |
 | 4 | The Logic App that sends the CSV in | [docs/02-ingest-logic-app.md](docs/02-ingest-logic-app.md) · [script](docs/videos/ep04-logic-app-ingest-script.md) |
 | 5 | The detection rule: query in, incident out | [docs/03-detections.md](docs/03-detections.md) · [script](docs/videos/ep05-detection-rule-script.md) |
-| Bonus | Microsoft Sentinel 101, by example | [playlist](https://www.youtube.com/playlist?list=PLYyAEoIo5XUE) · [docs/video-series.md](docs/video-series.md) |
+| Bonus | Microsoft Sentinel 101, by example | [playlist](https://www.youtube.com/playlist?list=PLYyAEoIo5XUE) · [docs/video-series.md](docs/video-series.md) · [written guides](docs/sentinel-101/README.md) |
 | 6 | The playbook: the incident starts a response by itself | [docs/04-playbooks.md](docs/04-playbooks.md) · [script](docs/videos/ep06-playbook-script.md) |
 | 7a | The SOAR box: one VM with TheHive and Shuffle | [docs/05-shuffle-thehive.md](docs/05-shuffle-thehive.md) · [script](docs/videos/ep07a-soar-box-script.md) |
 | 7b | Sentinel to TheHive, and back | [docs/05-shuffle-thehive.md](docs/05-shuffle-thehive.md) · [script](docs/videos/ep07b-sentinel-to-thehive-script.md) |
