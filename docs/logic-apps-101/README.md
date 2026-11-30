@@ -22,7 +22,7 @@ flowchart LR
 
 **Lab files:** [`logic-apps/`](../../logic-apps/), [`playbooks/`](../../playbooks/), guides [02](../02-ingest-logic-app.md) and [04](../04-playbooks.md)
 
-**Next series:** [Shuffle 101](../shuffle-101/README.md) → [TheHive 101](../thehive-101/README.md)
+**Series:** [Sentinel 101](../sentinel-101/README.md) → **Logic Apps 101** → [Shuffle 101](../shuffle-101/README.md) → [TheHive 101](../thehive-101/README.md)
 
 ---
 
