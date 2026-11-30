@@ -140,7 +140,7 @@ flowchart LR
 ## Try it yourself (15 minutes)
 
 1. Paste `sentinel_to_thehive.py` into a Python node, fill in the placeholders, and set the trigger to every minute.
-2. Post `signins.csv` and wait for the incident and playbook (Sentinel 101, Episode 5-6).
+2. Post `signins.csv` and wait for the incident and playbook ([Sentinel 101, Episodes 05](../sentinel-101/05-first-detection-rule.md) and [08](../sentinel-101/08-first-playbook.md)).
 3. Within 1-2 minutes, find the TheHive case with tag `sentinel-<N>` and the comment on the Sentinel incident.
 
 ---

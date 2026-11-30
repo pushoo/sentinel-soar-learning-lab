@@ -22,7 +22,7 @@ flowchart LR
 
 **Lab files:** [`soar/shuffle/`](../../soar/shuffle/), [`soar/api/`](../../soar/api/), guide [05](../05-shuffle-thehive.md)
 
-**Series:** [Logic Apps 101](../logic-apps-101/README.md) → **Shuffle 101** → [TheHive 101](../thehive-101/README.md)
+**Series:** [Sentinel 101](../sentinel-101/README.md) → [Logic Apps 101](../logic-apps-101/README.md) → **Shuffle 101** → [TheHive 101](../thehive-101/README.md)
 
 ---
 
