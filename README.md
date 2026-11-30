@@ -92,7 +92,7 @@ doesn't show up you know which hop broke.
 [![Watch the full course on YouTube](https://img.youtube.com/vi/JT4phZDic5Q/hqdefault.jpg)](https://youtu.be/JT4phZDic5Q)
 
 - ▶ **Full course, all parts in one video (32 min):** [https://youtu.be/JT4phZDic5Q](https://youtu.be/JT4phZDic5Q). Chapters and scripts: [docs/videos/full-course.md](docs/videos/full-course.md)
-- 📺 **Playlist, Microsoft Sentinel for Beginners (Sentinel 101):** [https://www.youtube.com/playlist?list=PLYyAEoIo5XUE](https://www.youtube.com/playlist?list=PLYyAEoIo5XUE). Ten short episodes plus the full course Written guides: [`docs/sentinel-101/`](docs/sentinel-101/README.md)
+- 📺 **Playlist, Microsoft Sentinel for Beginners (Sentinel 101):** [https://www.youtube.com/playlist?list=PLYyAEoIo5XUE](https://www.youtube.com/playlist?list=PLYyAEoIo5XUE). Ten short episodes plus the full course · Written guides: [`docs/sentinel-101/`](docs/sentinel-101/README.md)
 - ⚙️ **Then go deeper:** [Logic Apps 101](https://www.youtube.com/playlist?list=PLVvlY_JdOdjo) → [Shuffle 101](https://www.youtube.com/playlist?list=PLDadymNcqIQw) → [TheHive 101](https://www.youtube.com/playlist?list=PLKYCG1hT414s), 26 short episodes ([all links below](#part-2-soar-deep-dives-logic-apps-101--shuffle-101--thehive-101))
 - 🔔 **Channel:** [CISSP Coffee Shot](https://www.youtube.com/@CISSP-COFFEE-SHOT)
 
