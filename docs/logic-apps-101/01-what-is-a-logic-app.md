@@ -61,8 +61,7 @@ flowchart TB
         direction LR
         T(["Trigger"]) --> X1["Action"] --> X2["Action"] --> X3["Action"] --> O(["Output"])
     end
-    C -. is like .-> T
-    D -. is like .-> O
+    Shop -. "is like" .-> Azure
 ```
 *The order is the trigger. The barista's steps are the actions. The cup is the result.*
 
@@ -164,8 +163,7 @@ flowchart TB
         direction LR
         P1(["Sentinel incident trigger"]) --> P2["Get BadIPs watchlist"] --> P3["Compare incident IPs"] --> P4["Update incident"]
     end
-    I3 --> S1
-    S4 --> P1
+    Ingest --> Sentinel --> Playbook
 ```
 *One service, two jobs: Logic App 1 feeds Sentinel, Logic App 2 responds to it.*
 
