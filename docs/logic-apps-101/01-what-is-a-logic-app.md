@@ -3,7 +3,7 @@
 > **Logic Apps 101 · Episode 01** of the free SOAR deep-dive series on the CISSP Coffee Shot channel.
 > Learn what a Logic App is, how a trigger and its actions fit together, and where the two Logic Apps in this lab sit.
 
-▶ **Watch:** [youtu.be/dQnlrZtfzyk](https://youtu.be/dQnlrZtfzyk) · **Series:** Logic Apps 101 (9 episodes) · **Lab files:** [`logic-apps/`](../../logic-apps/), [`playbooks/`](../../playbooks/), guides [02](../02-ingest-logic-app.md) and [04](../04-playbooks.md)
+▶ **Watch:** [youtu.be/dQnlrZtfzyk](https://youtu.be/dQnlrZtfzyk) · **Series:** [Logic Apps 101](README.md) · **Lab files:** [`logic-apps/`](../../logic-apps/), [`playbooks/`](../../playbooks/), guides [02](../02-ingest-logic-app.md) and [04](../04-playbooks.md)
 
 > Learning lab. Synthetic data, lab tenant only. Not affiliated with Microsoft.
 
@@ -52,7 +52,7 @@ Everything else (conditions, loops, expressions, connections) is just a smarter 
 ## 2. The everyday analogy: a coffee-shop order ticket
 
 ```mermaid
-flowchart LR
+flowchart TB
     subgraph Shop["☕ Coffee shop"]
         direction LR
         C(["Customer orders"]) --> B1["Grind beans"] --> B2["Pull espresso"] --> B3["Steam milk"] --> D(["Hand over cup"])
@@ -151,17 +151,17 @@ Read it top to bottom and it is just a recipe:
 Here is the part that answers the opening question. A **Sentinel playbook is a Logic App**. The only difference is the trigger.
 
 ```mermaid
-flowchart LR
+flowchart TB
     subgraph Ingest["Logic App 1 · data in"]
-        direction TB
+        direction LR
         I1(["Request trigger"]) --> I2["Compose / Filter / Select"] --> I3["HTTP → Logs Ingestion API"]
     end
     subgraph Sentinel["Microsoft Sentinel"]
-        direction TB
+        direction LR
         S1[("SignInDemo_CL")] --> S2["Analytics rule (KQL)"] --> S3{{"Incident"}} --> S4["Automation rule"]
     end
     subgraph Playbook["Logic App 2 · response (playbook)"]
-        direction TB
+        direction LR
         P1(["Sentinel incident trigger"]) --> P2["Get BadIPs watchlist"] --> P3["Compare incident IPs"] --> P4["Update incident"]
     end
     I3 --> S1
@@ -240,7 +240,7 @@ If you can point at the trigger, say what each action does and find one run in h
 
 ## What's next
 
-**Episode 02: Consumption vs Standard.** The two ways to host a Logic App, what each one costs, and why this lab uses Consumption. ▶ [youtu.be/p0GgjMBDTDg](https://youtu.be/p0GgjMBDTDg)
+**Episode 02: Consumption vs Standard.** The two ways to host a Logic App, what each one costs, and why this lab uses Consumption. ▶ [youtu.be/p0GgjMBDTDg](https://youtu.be/p0GgjMBDTDg) · [Read the guide](02-consumption-vs-standard.md)
 
 👉 Full series and every episode: [README → Logic Apps 101](../../README.md#part-2-soar-deep-dives-logic-apps-101--shuffle-101--thehive-101)
 
