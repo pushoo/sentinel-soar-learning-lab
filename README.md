@@ -113,6 +113,24 @@ doesn't show up you know which hop broke.
 
 Full shot lists: [docs/video-series.md](docs/video-series.md)
 
+<details>
+<summary><b>Sentinel 101: all episodes</b></summary>
+
+| Episode | Title | Watch | Guide |
+|---|---|---|---|
+| 01 | What Is Microsoft Sentinel? SIEM Explained | [youtu.be/bky22YoXBSE](https://youtu.be/bky22YoXBSE) | [read](docs/sentinel-101/01-what-is-microsoft-sentinel.md) |
+| 02 | Log Analytics Workspace and Sentinel Pricing | [youtu.be/Zn8vIYr_MZI](https://youtu.be/Zn8vIYr_MZI) | [read](docs/sentinel-101/02-workspace-and-pricing.md) |
+| 03 | Connect Data: Content Hub and Data Connectors | [youtu.be/1DaMubbs-4Q](https://youtu.be/1DaMubbs-4Q) | [read](docs/sentinel-101/03-connect-data.md) |
+| 04 | KQL for Beginners: Catch a Brute-Force Attack | [youtu.be/GHgq_vHCI54](https://youtu.be/GHgq_vHCI54) | [read](docs/sentinel-101/04-kql-for-beginners.md) |
+| 05 | Build Your First Detection Rule | [youtu.be/yIxAG7yS1I4](https://youtu.be/yIxAG7yS1I4) | [read](docs/sentinel-101/05-first-detection-rule.md) |
+| 06 | Investigate an Incident Step by Step | [youtu.be/28lvzVzgyEM](https://youtu.be/28lvzVzgyEM) | [read](docs/sentinel-101/06-investigate-an-incident.md) |
+| 07 | Automation Rules vs Playbooks vs Workbooks | [youtu.be/HNaWbUkwQTg](https://youtu.be/HNaWbUkwQTg) | [read](docs/sentinel-101/07-automation-rules-playbooks-workbooks.md) |
+| 08 | Build Your First Playbook (SOAR) | [youtu.be/SYzhfloBA58](https://youtu.be/SYzhfloBA58) | [read](docs/sentinel-101/08-first-playbook.md) |
+| 09 | Build a Workbook Dashboard with KQL | [youtu.be/qkf5jS9THj4](https://youtu.be/qkf5jS9THj4) | [read](docs/sentinel-101/09-workbook-dashboard.md) |
+| 10 | What's Next for Sentinel, plus Lab Cleanup | [youtu.be/slo-I0ywUzY](https://youtu.be/slo-I0ywUzY) | [read](docs/sentinel-101/10-whats-next-and-cleanup.md) |
+
+</details>
+
 ### Part 2: SOAR deep dives (Logic Apps 101 → Shuffle 101 → TheHive 101)
 
 After Sentinel 101, three short beginner series go deeper into each tool in this lab. Every episode is about 1 to 1.5 minutes, uses one everyday analogy, then shows the real thing in this lab with synthetic data. Watch them in order.
@@ -124,50 +142,50 @@ After Sentinel 101, three short beginner series go deeper into each tool in this
 <details>
 <summary><b>Logic Apps 101: all episodes</b></summary>
 
-| Episode | Title | Watch | Publishes |
-|---|---|---|---|
-| 01 | What Is a Logic App? Azure Workflows Explained | [youtu.be/dQnlrZtfzyk](https://youtu.be/dQnlrZtfzyk) | Nov 23 |
-| 02 | Consumption vs Standard: Logic Apps Pricing Explained | [youtu.be/p0GgjMBDTDg](https://youtu.be/p0GgjMBDTDg) | Nov 23 |
-| 03 | Logic App Triggers: HTTP Request, Schedule & Events | [youtu.be/4r1blb4qmwE](https://youtu.be/4r1blb4qmwE) | Nov 23 |
-| 04 | Logic App Actions in the Designer: Compose, Filter, Select, HTTP | [youtu.be/KMZSv3dlmFU](https://youtu.be/KMZSv3dlmFU) | Nov 24 |
-| 05 | Logic App Expressions, Dynamic Content & Code View | [youtu.be/sCDQZ-auQZE](https://youtu.be/sCDQZ-auQZE) | Nov 24 |
-| 06 | Logic App Managed Identity: Connections Without Passwords | [youtu.be/nKuM5ibAIxA](https://youtu.be/nKuM5ibAIxA) | Nov 24 |
-| 07 | Logic App Run History: Debug & Resubmit a Run | [youtu.be/A1IUFiYpXes](https://youtu.be/A1IUFiYpXes) | Nov 25 |
-| 08 | Logic Apps as Microsoft Sentinel Playbooks (SOAR) | [youtu.be/6OSUxf4hVsM](https://youtu.be/6OSUxf4hVsM) | Nov 25 |
-| 09 | Logic Apps Monitoring, Cost & Lab Clean-Up | [youtu.be/MfAIVEKmO0w](https://youtu.be/MfAIVEKmO0w) | Nov 25 |
+| Episode | Title | Watch | Publishes | Guide |
+|---|---|---|---|---|
+| 01 | What Is a Logic App? Azure Workflows Explained | [youtu.be/dQnlrZtfzyk](https://youtu.be/dQnlrZtfzyk) | Nov 23 | [read](docs/logic-apps-101/01-what-is-a-logic-app.md) |
+| 02 | Consumption vs Standard: Logic Apps Pricing Explained | [youtu.be/p0GgjMBDTDg](https://youtu.be/p0GgjMBDTDg) | Nov 23 | [read](docs/logic-apps-101/02-consumption-vs-standard.md) |
+| 03 | Logic App Triggers: HTTP Request, Schedule & Events | [youtu.be/4r1blb4qmwE](https://youtu.be/4r1blb4qmwE) | Nov 23 | [read](docs/logic-apps-101/03-triggers.md) |
+| 04 | Logic App Actions in the Designer: Compose, Filter, Select, HTTP | [youtu.be/KMZSv3dlmFU](https://youtu.be/KMZSv3dlmFU) | Nov 24 | [read](docs/logic-apps-101/04-actions-in-the-designer.md) |
+| 05 | Logic App Expressions, Dynamic Content & Code View | [youtu.be/sCDQZ-auQZE](https://youtu.be/sCDQZ-auQZE) | Nov 24 | [read](docs/logic-apps-101/05-expressions-dynamic-content-code-view.md) |
+| 06 | Logic App Managed Identity: Connections Without Passwords | [youtu.be/nKuM5ibAIxA](https://youtu.be/nKuM5ibAIxA) | Nov 24 | [read](docs/logic-apps-101/06-managed-identity.md) |
+| 07 | Logic App Run History: Debug & Resubmit a Run | [youtu.be/A1IUFiYpXes](https://youtu.be/A1IUFiYpXes) | Nov 25 | [read](docs/logic-apps-101/07-run-history.md) |
+| 08 | Logic Apps as Microsoft Sentinel Playbooks (SOAR) | [youtu.be/6OSUxf4hVsM](https://youtu.be/6OSUxf4hVsM) | Nov 25 | [read](docs/logic-apps-101/08-logic-apps-as-sentinel-playbooks.md) |
+| 09 | Logic Apps Monitoring, Cost & Lab Clean-Up | [youtu.be/MfAIVEKmO0w](https://youtu.be/MfAIVEKmO0w) | Nov 25 | [read](docs/logic-apps-101/09-monitoring-cost-cleanup.md) |
 
 </details>
 
 <details>
 <summary><b>Shuffle 101: all episodes</b></summary>
 
-| Episode | Title | Watch | Publishes |
-|---|---|---|---|
-| 01 | What Is SOAR? Shuffle Open-Source SOAR Explained | [youtu.be/1i_kBLCBN74](https://youtu.be/1i_kBLCBN74) | Nov 26 |
-| 02 | Where Shuffle Runs: Docker, Ports & Locking It Down | [youtu.be/oA4Yeb_RwYk](https://youtu.be/oA4Yeb_RwYk) | Nov 26 |
-| 03 | A Tour of Shuffle: Workflows, Apps & Runs | [youtu.be/VYMlvE5P8Hg](https://youtu.be/VYMlvE5P8Hg) | Nov 26 |
-| 04 | Shuffle Apps & Authentication: Keep Secrets Out of Workflows | [youtu.be/9jWX_MorsbU](https://youtu.be/9jWX_MorsbU) | Nov 27 |
-| 05 | Shuffle Workflow Building Blocks: Triggers, Actions, Conditions | [youtu.be/NFdrzq62U2I](https://youtu.be/NFdrzq62U2I) | Nov 27 |
-| 06 | Shuffle Workflow: Microsoft Sentinel to TheHive | [youtu.be/ZhFhudBeHYw](https://youtu.be/ZhFhudBeHYw) | Nov 27 |
-| 07 | Debugging Shuffle Workflows: Reading Runs | [youtu.be/au3TkR_2rME](https://youtu.be/au3TkR_2rME) | Nov 28 |
-| 08 | Shuffle Workflow: Close the Loop Back to Microsoft Sentinel | [youtu.be/-Glcdm8jkMI](https://youtu.be/-Glcdm8jkMI) | Nov 28 |
-| 09 | Shuffle vs Cortex XSOAR: What Maps to What | [youtu.be/9c0ObkdcCuU](https://youtu.be/9c0ObkdcCuU) | Nov 28 |
+| Episode | Title | Watch | Publishes | Guide |
+|---|---|---|---|---|
+| 01 | What Is SOAR? Shuffle Open-Source SOAR Explained | [youtu.be/1i_kBLCBN74](https://youtu.be/1i_kBLCBN74) | Nov 26 | [read](docs/shuffle-101/01-what-is-soar-shuffle.md) |
+| 02 | Where Shuffle Runs: Docker, Ports & Locking It Down | [youtu.be/oA4Yeb_RwYk](https://youtu.be/oA4Yeb_RwYk) | Nov 26 | [read](docs/shuffle-101/02-where-shuffle-runs.md) |
+| 03 | A Tour of Shuffle: Workflows, Apps & Runs | [youtu.be/VYMlvE5P8Hg](https://youtu.be/VYMlvE5P8Hg) | Nov 26 | [read](docs/shuffle-101/03-tour-of-shuffle.md) |
+| 04 | Shuffle Apps & Authentication: Keep Secrets Out of Workflows | [youtu.be/9jWX_MorsbU](https://youtu.be/9jWX_MorsbU) | Nov 27 | [read](docs/shuffle-101/04-apps-and-authentication.md) |
+| 05 | Shuffle Workflow Building Blocks: Triggers, Actions, Conditions | [youtu.be/NFdrzq62U2I](https://youtu.be/NFdrzq62U2I) | Nov 27 | [read](docs/shuffle-101/05-workflow-building-blocks.md) |
+| 06 | Shuffle Workflow: Microsoft Sentinel to TheHive | [youtu.be/ZhFhudBeHYw](https://youtu.be/ZhFhudBeHYw) | Nov 27 | [read](docs/shuffle-101/06-sentinel-to-thehive.md) |
+| 07 | Debugging Shuffle Workflows: Reading Runs | [youtu.be/au3TkR_2rME](https://youtu.be/au3TkR_2rME) | Nov 28 | [read](docs/shuffle-101/07-debugging-runs.md) |
+| 08 | Shuffle Workflow: Close the Loop Back to Microsoft Sentinel | [youtu.be/-Glcdm8jkMI](https://youtu.be/-Glcdm8jkMI) | Nov 28 | [read](docs/shuffle-101/08-close-the-loop.md) |
+| 09 | Shuffle vs Cortex XSOAR: What Maps to What | [youtu.be/9c0ObkdcCuU](https://youtu.be/9c0ObkdcCuU) | Nov 28 | [read](docs/shuffle-101/09-shuffle-vs-xsoar.md) |
 
 </details>
 
 <details>
 <summary><b>TheHive 101: all episodes</b></summary>
 
-| Episode | Title | Watch | Publishes |
-|---|---|---|---|
-| 01 | What Is TheHive? Case Management for SOC Analysts | [youtu.be/aeD8neImKjI](https://youtu.be/aeD8neImKjI) | Nov 29 |
-| 02 | TheHive Organisations, Users & Roles | [youtu.be/M0yQtQj4jRc](https://youtu.be/M0yQtQj4jRc) | Nov 29 |
-| 03 | TheHive Alerts vs Cases: What's the Difference? | [youtu.be/y5EJ-JRB7Hc](https://youtu.be/y5EJ-JRB7Hc) | Nov 29 |
-| 04 | Anatomy of a TheHive Case: Observables, Tasks, TTPs & Timeline | [youtu.be/bgHh1iAGdqw](https://youtu.be/bgHh1iAGdqw) | Nov 30 |
-| 05 | Working a TheHive Case as a SOC Analyst | [youtu.be/rxlVnjg9c5U](https://youtu.be/rxlVnjg9c5U) | Nov 30 |
-| 06 | Closing a TheHive Case with a Verdict (True Positive) | [youtu.be/B4AqULFARwc](https://youtu.be/B4AqULFARwc) | Nov 30 |
-| 07 | TheHive Timelines & Dashboards | [youtu.be/ocHoAvH_dcw](https://youtu.be/ocHoAvH_dcw) | Dec 1 |
-| 08 | TheHive vs Cortex XSOAR War Room | [youtu.be/tmMaiMG_7tM](https://youtu.be/tmMaiMG_7tM) | Dec 1 |
+| Episode | Title | Watch | Publishes | Guide |
+|---|---|---|---|---|
+| 01 | What Is TheHive? Case Management for SOC Analysts | [youtu.be/aeD8neImKjI](https://youtu.be/aeD8neImKjI) | Nov 29 | [read](docs/thehive-101/01-what-is-thehive.md) |
+| 02 | TheHive Organisations, Users & Roles | [youtu.be/M0yQtQj4jRc](https://youtu.be/M0yQtQj4jRc) | Nov 29 | [read](docs/thehive-101/02-organisations-users-roles.md) |
+| 03 | TheHive Alerts vs Cases: What's the Difference? | [youtu.be/y5EJ-JRB7Hc](https://youtu.be/y5EJ-JRB7Hc) | Nov 29 | [read](docs/thehive-101/03-alerts-vs-cases.md) |
+| 04 | Anatomy of a TheHive Case: Observables, Tasks, TTPs & Timeline | [youtu.be/bgHh1iAGdqw](https://youtu.be/bgHh1iAGdqw) | Nov 30 | [read](docs/thehive-101/04-anatomy-of-a-case.md) |
+| 05 | Working a TheHive Case as a SOC Analyst | [youtu.be/rxlVnjg9c5U](https://youtu.be/rxlVnjg9c5U) | Nov 30 | [read](docs/thehive-101/05-working-a-case.md) |
+| 06 | Closing a TheHive Case with a Verdict (True Positive) | [youtu.be/B4AqULFARwc](https://youtu.be/B4AqULFARwc) | Nov 30 | [read](docs/thehive-101/06-closing-a-case.md) |
+| 07 | TheHive Timelines & Dashboards | [youtu.be/ocHoAvH_dcw](https://youtu.be/ocHoAvH_dcw) | Dec 1 | [read](docs/thehive-101/07-timelines-dashboards.md) |
+| 08 | TheHive vs Cortex XSOAR War Room | [youtu.be/tmMaiMG_7tM](https://youtu.be/tmMaiMG_7tM) | Dec 1 | [read](docs/thehive-101/08-thehive-vs-xsoar-war-room.md) |
 
 </details>
 
