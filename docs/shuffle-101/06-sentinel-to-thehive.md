@@ -70,19 +70,15 @@ The script prints one line at the end, which is what you read in the run:
 
 ```mermaid
 flowchart LR
-    subgraph S["Sentinel incident"]
-        direction TB
-        s1["title"] ~~~ s2["severity"] ~~~ s3["incidentNumber"] ~~~ s4["IP / Account / Host entities"] ~~~ s5["incidentUrl"]
-    end
-    subgraph H["TheHive case"]
-        direction TB
-        h1["title"] ~~~ h2["severity 1-4"] ~~~ h3["tags sentinel, sentinel-N"] ~~~ h4["observables ip / mail / hostname"] ~~~ h5["link in description"]
-    end
-    s1 --> h1
-    s2 --> h2
-    s3 --> h3
-    s4 --> h4
-    s5 --> h5
+    s1["Sentinel: title"] --> h1["TheHive: title"]
+    s2["Sentinel: severity"] --> h2["TheHive: severity 1-4"]
+    s3["Sentinel: incidentNumber"] --> h3["TheHive: tags sentinel, sentinel-N"]
+    s4["Sentinel: IP / Account / Host entities"] --> h4["TheHive: observables ip / mail / hostname"]
+    s5["Sentinel: incidentUrl"] --> h5["TheHive: link in description"]
+    classDef sen fill:#deecf9,stroke:#0078d4,color:#000;
+    classDef hive fill:#fff4ce,stroke:#c19c00,color:#000;
+    class s1,s2,s3,s4,s5 sen;
+    class h1,h2,h3,h4,h5 hive;
 ```
 *The `sentinel-N` tag is the thread that ties the two records together.*
 
